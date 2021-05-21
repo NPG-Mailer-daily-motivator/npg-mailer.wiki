@@ -1,2 +1,2 @@
-Tutaj znajduje się dokumentacja projektu NPG-DAILY-MOTIVATOR.
+**Tutaj znajduje się dokumentacja projektu NPG-DAILY-MOTIVATOR.**
 
