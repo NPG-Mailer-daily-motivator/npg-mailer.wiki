@@ -12,7 +12,9 @@ W kolejnym kroku poprawiono formatowanie tekstu oraz dodano funkcjonalność inf
 
 ![](https://i.gyazo.com/ed2a887630e8a245d79d5bb5982ecb8d.png)
 
-Następnie zaimplementowano funkcjonalność wysyłającą złote myśli
+W ostatniej implementacji dodano funkcjonalność wysyłającą złote myśli
 
 ![](https://i.gyazo.com/1be775284358edd6c49d4ff990c8a10b.png)
+
+Jak widać, wszystko działa zgodnie z założeniami. Złote myśli które zostały już użyte zostają wykluczone z bazy podczas działania programu. Przywrócenie ich wymaga zresetowania działania programu.
 
